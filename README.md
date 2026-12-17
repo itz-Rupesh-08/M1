@@ -110,7 +110,6 @@ Write a program to find minimum between two fraction numbers using conditional o
 7.	Print the minimum value.
 
 ## PROGRAM:
-
 #include <stdio.h>
 
 int main() {

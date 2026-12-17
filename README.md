@@ -127,7 +127,6 @@ int main() {
     printf("Minimum fraction value: %.4f\n", minFraction);
     return 0;
 }
-
 ## OUTPUT:
 
 
